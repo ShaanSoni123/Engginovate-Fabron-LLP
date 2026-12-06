@@ -1,6 +1,7 @@
 export const company = {
   name: "Engginovate Fabaron LLP",
-  location: "Surat, Gujarat, India",
+  location: "Por Industrial Park, Plot no 65/B, near Por, GIDC, Por, Gujarat 391243, India",
+  hours: "Monday–Saturday, 8:30 AM – 9:00 PM",
   founded: 2017,
   heroTitle: "Engineering the Future. Powering Innovation.",
   heroSubtitle: "Advanced Fabrication, EPC Solutions & Industrial Excellence",
