@@ -28,7 +28,7 @@ export const navLinks = [
 export const stats = [
   { label: "Years of Expertise", value: "8+" },
   { label: "Projects Delivered", value: "120+" },
-  { label: "Industries Served", value: "18+" },
+  { label: "Industries Served", value: "20+" },
   { label: "Client Satisfaction", value: "98%" },
 ];
 

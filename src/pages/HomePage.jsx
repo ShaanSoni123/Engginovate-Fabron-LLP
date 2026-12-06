@@ -33,7 +33,7 @@ function HomePage() {
         <div className="grid gap-10 md:grid-cols-2 md:items-center">
           <div>
             <p className="corp-title text-sm font-semibold uppercase tracking-widest">About Engginovate Fabaron LLP</p>
-            <h2 className="mt-4 text-3xl font-bold text-[#1F2937]">Built in Surat. Trusted Across Industrial India.</h2>
+            <h2 className="mt-4 text-3xl font-bold text-[#1F2937]">Based in Por, Gujarat. Trusted Across Industrial India.</h2>
             <p className="mt-4 text-[#6B7280]">
               Since {company.founded}, we have delivered precision engineering and heavy fabrication solutions for high-demand industrial and energy applications. Our team combines technical rigor, disciplined execution, and quality-first delivery.
             </p>

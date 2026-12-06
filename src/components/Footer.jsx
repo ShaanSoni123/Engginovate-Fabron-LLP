@@ -23,9 +23,9 @@ function Footer() {
         </div>
         <div>
           <h4 className="text-sm font-semibold uppercase tracking-wide text-[#F5F5F5]">Contact</h4>
-          <p className="mt-4 text-sm text-[#F5F5F5]/85">Surat, Gujarat, India</p>
-          <p className="mt-1 text-sm text-[#F5F5F5]/85">foram@engginovate.com</p>
-          <p className="mt-1 text-sm text-[#F5F5F5]/85">+91 9879617226</p>
+          <p className="mt-4 text-sm text-[#F5F5F5]/85">{company.location}</p>
+          <p className="mt-2 text-sm text-[#F5F5F5]/85">{company.hours}</p>
+          <p className="mt-2 text-sm text-[#F5F5F5]/85">foram@engginovate.com</p>
           <div className="mt-4 flex gap-3 text-xs">
             <a
               href="https://www.linkedin.com/company/engginovate-fabaron-llp/"

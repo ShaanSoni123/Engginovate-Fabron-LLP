@@ -6,7 +6,7 @@ export const servicesPage = {
   hero: {
     title: "Capabilities & Delivery",
     subtitle:
-      "Design-to-dispatch execution for heavy engineering, transformer-class fabrications, and load-bearing structures — anchored by disciplined QA and in-house manufacturing at Surat.",
+      "Design-to-dispatch execution for heavy engineering, transformer-class fabrications, and load-bearing structures — anchored by disciplined QA and in-house manufacturing at Por, Gujarat.",
   },
 
   introduction: {
@@ -15,7 +15,7 @@ export const servicesPage = {
     founderNote:
       "He has conceived and industrialised over a hundred high-impact process improvements that drove measurable cost savings and quality gains. His structural system for kinetic energy turbines (4 × 5 kW) was the first in the world to hold turbines in a single row under extreme river flow, commissioned at Neyveli Lignite Corporation, Tamil Nadu.",
     coreBusiness: [
-      "Fabrication of transformer and reactor tanks and core frames from 100 kVA up to 500 MVA class (including up to 765 kV applications) in a 25,000 sq. ft shop at Surat, served by a 15 MT EOT crane.",
+      "Fabrication of transformer and reactor tanks and core frames from 100 kVA up to 500 MVA class (including up to 765 kV applications) in a 25,000 sq. ft shop at Por Industrial Park, served by a 15 MT EOT crane.",
       "Integrated design and manufacturing of structural buildings and engineered steel systems for industrial and infrastructure clients.",
     ],
     divisions: [
@@ -47,7 +47,7 @@ export const servicesPage = {
       image: tanksExampleImage,
     },
     {
-      title: "Surat fabrication footprint",
+      title: "Por fabrication footprint",
       description:
         "Consolidated heavy fabrication under one roof — from released drawings to dispatch — with traceable materials and stage-wise inspection.",
       image: facilityImage,
@@ -58,7 +58,7 @@ export const servicesPage = {
     intro: "Leadership and technical depth across design, manufacturing, and field coordination.",
     members: [
       { name: "Foram Soni", role: "BE Mechatronics, MBA (SPJIMR), NDT Level II", experience: "20+ years" },
-      { name: "Veronica Soni", role: "BE Information & Technology", experience: "20+ years" },
+      { name: "Vicky Soni", role: "BE Information & Technology", experience: "20+ years" },
       { name: "Briyan Bhandari", role: "BE Mechanical", experience: "6+ years" },
       { name: "Kaushal Desai", role: "DE Mechanical", experience: "16+ years" },
       { name: "Ramesh Gautam", role: "DPCT", experience: "16+ years" },

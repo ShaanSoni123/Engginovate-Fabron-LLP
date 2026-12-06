@@ -9,7 +9,7 @@ function AboutPage() {
         <p className="corp-title text-sm font-semibold uppercase tracking-widest">About Us</p>
         <h1 className="mt-3 text-4xl font-bold text-[#1F2937]">Engineering Excellence With Industrial Depth</h1>
         <p className="mt-6 max-w-3xl text-[#6B7280]">
-          {company.name}, founded in {company.founded} and based in {company.location}, is an industrial engineering company focused on fabrication quality, reliable delivery, and long-term client value.
+          {company.name}, founded in {company.founded} and based at {company.location}, is an industrial engineering company focused on fabrication quality, reliable delivery, and long-term client value.
         </p>
       </RevealSection>
 
