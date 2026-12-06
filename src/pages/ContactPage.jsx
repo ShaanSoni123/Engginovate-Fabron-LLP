@@ -13,7 +13,7 @@ function ContactPage() {
         <RevealSection className="rounded-xl border border-[#0F3D2E]/10 bg-[#F5F5F5] p-8 shadow-sm">
           <h2 className="text-2xl font-semibold text-[#0F3D2E]">Get in Touch</h2>
           <p className="mt-4 text-[#6B7280]">
-            Plot No. 265, GIDC Bhatpore, Ta. Chorasi, Surat, Gujarat 394510, India
+          Plot No. 65/B, Por Industrial Park, Near Por GIDC, Behind Sahyog Hotel, Por, Vadodara - 391 243, Gujarat, INDIA
           </p>
           <p className="mt-1 text-[#6B7280]">foram@engginovate.com</p>
 
